@@ -239,116 +239,12 @@
     ]
   },
   "late": {
-    "saved_at": "2026-12-05T22:32:55.884032+00:00",
+    "saved_at": "2026-12-09T01:29:50.859406+00:00",
     "games": [
-      {
-        "away_team": "DET",
-        "home_team": "ATL",
-        "spread_close": 6.5,
-        "total_close": 53.5,
-        "favorite": "DET",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "JAX",
-        "home_team": "CHI",
-        "spread_close": -3.0,
-        "total_close": 43.5,
-        "favorite": "CHI",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "CIN",
-        "home_team": "CLE",
-        "spread_close": 7.0,
-        "total_close": 40.5,
-        "favorite": "CIN",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "GB",
-        "home_team": "NO",
-        "spread_close": 5.5,
-        "total_close": 43.5,
-        "favorite": "GB",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "LAC",
-        "home_team": "TB",
-        "spread_close": -6.0,
-        "total_close": 41.5,
-        "favorite": "TB",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "SF",
-        "home_team": "NYG",
-        "spread_close": 7.0,
-        "total_close": 46.5,
-        "favorite": "SF",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "WSH",
-        "home_team": "TEN",
-        "spread_close": 3.5,
-        "total_close": 42.5,
-        "favorite": "WSH",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "PHI",
-        "home_team": "ARI",
-        "spread_close": 3.5,
-        "total_close": 37.5,
-        "favorite": "PHI",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "MIA",
-        "home_team": "DEN",
-        "spread_close": -16.5,
-        "total_close": 36.5,
-        "favorite": "DEN",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "BUF",
-        "home_team": "NE",
-        "spread_close": 8.5,
-        "total_close": 44.5,
-        "favorite": "BUF",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "CAR",
-        "home_team": "MIN",
-        "spread_close": -7.0,
-        "total_close": 44.5,
-        "favorite": "MIN",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "HOU",
-        "home_team": "PIT",
-        "spread_close": 1.5,
-        "total_close": 36.5,
-        "favorite": "HOU",
-        "bookmaker": "DraftKings"
-      },
-      {
-        "away_team": "DAL",
-        "home_team": "SEA",
-        "spread_close": -7.0,
-        "total_close": 51.5,
-        "favorite": "SEA",
-        "bookmaker": "DraftKings"
-      },
       {
         "away_team": "MIN",
         "home_team": "NE",
-        "spread_close": 6.0,
+        "spread_close": 4.5,
         "total_close": 39.5,
         "favorite": "MIN",
         "bookmaker": "DraftKings"
@@ -356,15 +252,15 @@
       {
         "away_team": "ATL",
         "home_team": "CLE",
-        "spread_close": -1.5,
-        "total_close": 40.5,
+        "spread_close": -3.5,
+        "total_close": 36.5,
         "favorite": "CLE",
         "bookmaker": "DraftKings"
       },
       {
         "away_team": "TB",
         "home_team": "BAL",
-        "spread_close": -1.5,
+        "spread_close": -2.5,
         "total_close": 43.5,
         "favorite": "BAL",
         "bookmaker": "DraftKings"
@@ -372,31 +268,31 @@
       {
         "away_team": "NO",
         "home_team": "CAR",
-        "spread_close": -6.5,
-        "total_close": 44.5,
+        "spread_close": -5.5,
+        "total_close": 45.5,
         "favorite": "CAR",
         "bookmaker": "DraftKings"
       },
       {
         "away_team": "CHI",
         "home_team": "MIA",
-        "spread_close": 15.5,
-        "total_close": 44.5,
+        "spread_close": 16.5,
+        "total_close": 43.5,
         "favorite": "CHI",
         "bookmaker": "DraftKings"
       },
       {
         "away_team": "KC",
         "home_team": "CIN",
-        "spread_close": 1.5,
-        "total_close": 48.5,
+        "spread_close": 2.5,
+        "total_close": 47.5,
         "favorite": "KC",
         "bookmaker": "DraftKings"
       },
       {
         "away_team": "DEN",
         "home_team": "NYJ",
-        "spread_close": 3.5,
+        "spread_close": 3.0,
         "total_close": 42.5,
         "favorite": "DEN",
         "bookmaker": "DraftKings"
@@ -404,8 +300,8 @@
       {
         "away_team": "TEN",
         "home_team": "DET",
-        "spread_close": -12.5,
-        "total_close": 55.5,
+        "spread_close": -7.5,
+        "total_close": 54.5,
         "favorite": "DET",
         "bookmaker": "DraftKings"
       },
@@ -413,15 +309,15 @@
         "away_team": "HOU",
         "home_team": "WSH",
         "spread_close": 2.5,
-        "total_close": 46.5,
+        "total_close": 44.5,
         "favorite": "HOU",
         "bookmaker": "DraftKings"
       },
       {
         "away_team": "IND",
         "home_team": "PHI",
-        "spread_close": -3.5,
-        "total_close": 42.5,
+        "spread_close": -2.5,
+        "total_close": 41.5,
         "favorite": "PHI",
         "bookmaker": "DraftKings"
       },
@@ -429,32 +325,168 @@
         "away_team": "LAC",
         "home_team": "LV",
         "spread_close": -3.0,
-        "total_close": 42.5,
+        "total_close": 43.5,
         "favorite": "LV",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "LAR",
+        "home_team": "SF",
+        "spread_close": -5.5,
+        "total_close": 46.5,
+        "favorite": "SF",
         "bookmaker": "DraftKings"
       },
       {
         "away_team": "NYG",
         "home_team": "SEA",
         "spread_close": -7.0,
-        "total_close": 41.5,
+        "total_close": 40.5,
         "favorite": "SEA",
         "bookmaker": "DraftKings"
       },
       {
         "away_team": "BUF",
         "home_team": "GB",
-        "spread_close": 3.0,
-        "total_close": 46.5,
+        "spread_close": 2.5,
+        "total_close": 49.5,
         "favorite": "BUF",
         "bookmaker": "DraftKings"
       },
       {
         "away_team": "PIT",
         "home_team": "JAX",
-        "spread_close": -7.0,
-        "total_close": 42.5,
+        "spread_close": -6.5,
+        "total_close": 39.5,
         "favorite": "JAX",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "SF",
+        "home_team": "LAC",
+        "spread_close": 13.5,
+        "total_close": 46.5,
+        "favorite": "SF",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "SEA",
+        "home_team": "PHI",
+        "spread_close": 7.5,
+        "total_close": 39.5,
+        "favorite": "SEA",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "CHI",
+        "home_team": "BUF",
+        "spread_close": -1.5,
+        "total_close": 52.5,
+        "favorite": "BUF",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "ATL",
+        "home_team": "WSH",
+        "spread_close": -5.5,
+        "total_close": 42.5,
+        "favorite": "WSH",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "BAL",
+        "home_team": "PIT",
+        "spread_close": -2.5,
+        "total_close": 40.5,
+        "favorite": "PIT",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "CIN",
+        "home_team": "CAR",
+        "spread_close": 3.5,
+        "total_close": 50.5,
+        "favorite": "CIN",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "CLE",
+        "home_team": "NYG",
+        "spread_close": -3.0,
+        "total_close": 40.5,
+        "favorite": "NYG",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "MIA",
+        "home_team": "GB",
+        "spread_close": -14.5,
+        "total_close": 42.5,
+        "favorite": "GB",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "JAX",
+        "home_team": "HOU",
+        "spread_close": 1.5,
+        "total_close": 47.5,
+        "favorite": "JAX",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "IND",
+        "home_team": "TEN",
+        "spread_close": -2.5,
+        "total_close": 46.5,
+        "favorite": "TEN",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "NO",
+        "home_team": "TB",
+        "spread_close": -6.0,
+        "total_close": 42.5,
+        "favorite": "TB",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "NYJ",
+        "home_team": "ARI",
+        "spread_close": 3.0,
+        "total_close": 45.5,
+        "favorite": "NYJ",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "DAL",
+        "home_team": "LAR",
+        "spread_close": -6.5,
+        "total_close": 51.5,
+        "favorite": "LAR",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "DEN",
+        "home_team": "LV",
+        "spread_close": 4.5,
+        "total_close": 43.5,
+        "favorite": "DEN",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "DET",
+        "home_team": "MIN",
+        "spread_close": -2.5,
+        "total_close": 45.5,
+        "favorite": "MIN",
+        "bookmaker": "DraftKings"
+      },
+      {
+        "away_team": "NE",
+        "home_team": "KC",
+        "spread_close": -9.5,
+        "total_close": 42.5,
+        "favorite": "KC",
         "bookmaker": "DraftKings"
       }
     ]
